@@ -1,0 +1,26 @@
+# Java / Maven
+target/
+*.log
+
+# IDE
+.idea/
+*.iml
+out/
+
+# UI test artefacts
+logs/
+drivers/
+reports/
+screenshots/
+
+# Editors
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# (Maven wrapper'ı repo'da tutacaksan bunları SİLME!)
+# !.mvn/wrapper/maven-wrapper.jar
+# mvnw
+# mvnw.cmd
